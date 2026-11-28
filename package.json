@@ -1,0 +1,14 @@
+{
+  "name": "distributed-auth-service",
+  "version": "1.0.0",
+  "description": "Distributed authentication and email verification service with PostgreSQL, Redis coordination, and BullMQ workers.",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix server start",
+    "dev": "npm --prefix server run dev",
+    "worker": "npm --prefix server run worker",
+    "worker:dev": "npm --prefix server run worker:dev",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down"
+  }
+}
